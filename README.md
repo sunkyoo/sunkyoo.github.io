@@ -22,7 +22,9 @@
 * [코딩 테스트를 위한 자료 구조와 알고리즘 with C++](https://github.com/sunkyoo/CPP-Data-Structures-and-Algorithms){:target="_blank"} (길벗, 2020, 번역서) / [[YES24]](http://www.yes24.com/Product/Goods/95863013){:target="_blank"} [[길벗]](https://www.gilbut.co.kr/book/view?bookcode=BN002938){:target="_blank"}
 * OpenCV5: 컴퓨터 비전 원리와 응용 with 파이썬 (길벗, 2026)
 
-![books](./assets/img/books.png)
+<p align="center">
+  <img src="./assets/img/books.png" alt="books" width="400" />
+</p>
 
 ## Lectures/Seminars/Projects
 
