@@ -20,7 +20,7 @@
 * [Visual C++ 영상 처리 프로그래밍](https://github.com/sunkyoo/ippbook_vs2015){:target="_blank"} (길벗, 2015) / [[YES24]](http://www.yes24.com/Product/goods/23512691){:target="_blank"} [[길벗]](https://www.gilbut.co.kr/book/view?bookcode=BN001382){:target="_blank"}
 * [OpenCV 4로 배우는 컴퓨터 비전과 머신 러닝](https://sunkyoo.github.io/opencv4cvml/){:target="_blank"} (길벗, 2019) / [[YES24]](http://www.yes24.com/Product/Goods/71829618){:target="_blank"} [[길벗]](https://www.gilbut.co.kr/book/view?bookcode=BN002402){:target="_blank"}
 * [코딩 테스트를 위한 자료 구조와 알고리즘 with C++](https://github.com/sunkyoo/CPP-Data-Structures-and-Algorithms){:target="_blank"} (길벗, 2020, 번역서) / [[YES24]](http://www.yes24.com/Product/Goods/95863013){:target="_blank"} [[길벗]](https://www.gilbut.co.kr/book/view?bookcode=BN002938){:target="_blank"}
-* OpenCV5: 컴퓨터 비전 원리와 응용 with 파이썬 (길벗, 2026)
+* [OpenCV5: 컴퓨터 비전 원리와 응용 with 파이썬](https://github.com/sunkyoo/opencv5-python){:target="_blank"} (길벗, 2026) / [[교보문고]](https://product.kyobobook.co.kr/detail/S000222250037){:target="_blank"} [[YES24]](https://www.yes24.com/product/goods/206129001){:target="_blank"} [[알라딘]](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=409928555){:target="_blank"}
 
 <p align="center">
   <img src="./assets/img/books.png" alt="books" width="400" />
